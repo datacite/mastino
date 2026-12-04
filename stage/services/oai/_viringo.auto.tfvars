@@ -1,4 +1,4 @@
 viringo_tags = {
-  sha = "9ea1aaa"
+  sha = "3072615"
   version = ""
 }
