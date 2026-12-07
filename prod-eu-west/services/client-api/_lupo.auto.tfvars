@@ -1,4 +1,4 @@
 lupo_tags = {
-  sha = "48ba675b0f57914cb8499492412a64e51b362af6"
-  version = "5.97"
+  sha = "4d600d5cf73b3cf4d1954fc73447b1d4e28e51e7"
+  version = "5.98"
 }
