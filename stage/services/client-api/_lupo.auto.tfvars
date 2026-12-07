@@ -1,4 +1,4 @@
 lupo_tags = {
-  sha = "4d600d5cf73b3cf4d1954fc73447b1d4e28e51e7"
-  version = "main"
+  sha = "b98ac34fc80b8f1b1685e8f0999428c2c5e60131"
+  version = "add-annual-revenue-field"
 }
