@@ -35,7 +35,7 @@
       },
       {
         "name": "LOG_LEVEL",
-        "value": "info"
+        "value": "error"
       },
       {
         "name": "JWT_PUBLIC_KEY",
@@ -181,7 +181,7 @@
         "name": "REDLOY_UNIQUE_ID",
         "value": "5e74ce71-bcb9-4379-8727-8a652683e181"
       },
-      { 
+      {
         "name": "ROR_ANALYSIS_S3_BUCKET",
         "value": "${ror_analysis_s3_bucket}"
       },
